@@ -1,0 +1,7 @@
+torch>=2.1.0
+demucs>=4.0.1
+librosa>=0.10.1
+soundfile>=0.12.1
+scipy>=1.11.0
+numpy>=1.24.0
+google-genai>=1.0.0
